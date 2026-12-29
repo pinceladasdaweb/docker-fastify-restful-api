@@ -32,7 +32,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "mongodb-memory-server": "^12.1.0",
     "nodemon": "^3.1.14",
     "standard": "^17.1.2"
