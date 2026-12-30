@@ -48,7 +48,7 @@
     "@sentry/node": "^11.29.0",
     "ajv-errors": "^3.0.0",
     "ajv-formats": "^3.0.1",
-    "ajv-keywords": "^5.1.0",
+    "ajv-keywords": "^5.2.0",
     "bcryptjs": "^3.0.3",
     "dotenv": "^18.0.10",
     "fastify": "^5.12.10",
